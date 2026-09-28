@@ -19,63 +19,55 @@ sections: {
 
 export const newsItems: NewsItem[] = [
 
-  {
-    slug: "low-cost-soil-structure-assessment",
-    date: "September 2026",
-    category: "Soil Health",
-    title: "From spade to smartphone: making soil assessment more accessible",
-    excerpt:
-      "CAgriLab partner HAMK is exploring how simple field-based soil assessment can be combined with image analysis and low-cost digital tools.",
-    intro:
-      "Assessing soil health does not always require expensive equipment. CAgriLab partner HAMK is exploring how established field methods for evaluating soil structure can be combined with image-based approaches and accessible digital technologies.",
+ {
+  slug: "low-cost-soil-structure-assessment",
+  date: "September 2026",
+  category: "Soil Health",
+  title: "From spade to smartphone: making soil assessment more accessible",
+  excerpt:
+    "CAgriLab partner HAMK is exploring how simple field-based soil assessment can be combined with image analysis and low-cost digital tools.",
+  intro:
+    "Assessing soil structure does not necessarily require expensive equipment. CAgriLab partner HAMK is exploring whether simple field assessments can be combined with image analysis to make soil monitoring more accessible.",
 
-    sections: [
-      {
-        heading: "A simple way to examine soil structure",
-        paragraphs: [
-          "One approach being used in this work is visual evaluation of soil structure. The Finnish MARA (Maan rakenteen aistinvarainen arviointi) method provides a practical field-based approach for assessing the physical condition of soil.",
-          "A block of soil is removed with a spade and examined for characteristics including aggregate structure, porosity and rooting. The soil can then be compared with reference examples representing different levels of soil structure.",
-          "The method provides a practical way of observing differences in soil structure without requiring specialised laboratory equipment.",
-        ],
-        image: "/soil-structure-assessment.png",
-        imageAlt:
-          "Visual guide showing the process of assessing soil structure in the field",
-        imageCredit:
-          "Maan rakenteen aistinvarainen arviointi (MARA), University of Helsinki Ruralia Institute / OSMO project. CC BY-SA 4.0.",
-        imageCreditUrl: "https://aoe.fi/materiaali/1126",
-      },
-      {
-        heading: "From visual assessment to digital measurement",
-        paragraphs: [
-          "CAgriLab is investigating how low-cost and widely available technologies can make agricultural measurements easier to collect and use.",
-          "At HAMK, this includes work on image-based soil structure assessment. The longer-term opportunity is to investigate whether observations traditionally made by examining soil in the field can also be quantified from images using computer vision and artificial intelligence.",
-          "Smartphones are particularly interesting because they combine a camera, computing capability and connectivity in a device that farmers and researchers already routinely carry.",
-        ],
-        image: "/vess-score-chart.png",
-        imageAlt:
-          "Soil structure reference chart showing soil structure from friable to very compact",
-        imageCredit:"Maan rakenteen aistinvarainen arviointi (MARA), University of Helsinki Ruralia Institute / OSMO project. CC BY-SA 4.0.",
-        imageCreditUrl: "https://aoe.fi/materiaali/1126",
-      },
-      {
-        heading: "Lowering the barrier to soil health monitoring",
-        paragraphs: [
-          "This work reflects one of CAgriLab's core objectives: developing low-cost approaches for measuring indicators of soil health and biodiversity.",
-          "Rather than relying only on specialist sensors or laboratory measurements, the project is exploring how smartphones, cameras and other accessible technologies can complement established agricultural assessment methods.",
-          "Making measurements easier and cheaper to collect could allow more farmers and Living Labs to contribute observations, helping to expand the evidence available on soil condition and regenerative agricultural practices.",
-        ],
-      },
-      {
-        heading: "Connecting field observations with CAgriLab",
-        paragraphs: [
-          "The next step is not simply to make individual measurements, but to make those measurements useful across Living Labs.",
-          "CAgriLab is developing Digital Twins and data-sharing infrastructure that can bring together information about fields, experiments, management practices and environmental conditions.",
-          "In this way, a simple observation made in the field could become part of a wider digital record that helps researchers compare conditions across locations and discover evidence from farms and Living Labs operating under similar circumstances.",
-        ],
-      },
-    ],
-  },
-
+  sections: [
+    {
+      heading: "Looking at the soil",
+      paragraphs: [
+        "The Finnish MARA (Maan rakenteen aistinvarainen arviointi) method is a practical way of assessing soil structure in the field. A block of soil is dug out with a spade and carefully broken apart by hand.",
+        "The person carrying out the assessment looks at things such as the size and shape of soil aggregates, how easily they crumble, pore space, root growth and the presence of earthworms. These observations can then be compared with reference examples to assess the physical condition of the soil.",
+        "This gives farmers and researchers a simple way of examining soil structure while standing in the field.",
+      ],
+      image: "/soil-structure-assessment.png",
+      imageAlt:
+        "Visual guide showing the process of assessing soil structure in the field",
+      imageCredit:
+        "Maan rakenteen aistinvarainen arviointi (MARA), University of Helsinki Ruralia Institute / OSMO project. CC BY-SA 4.0.",
+      imageCreditUrl: "https://aoe.fi/materiaali/1126",
+    },
+    {
+      heading: "Can a camera do some of this?",
+      paragraphs: [
+        "HAMK's work in CAgriLab is exploring image-based soil structure assessment.",
+        "The idea is straightforward: if soil structure can be assessed visually by examining a soil sample, can some of that assessment also be made from photographs?",
+        "This links directly to one of CAgriLab's objectives: investigating whether widely available technologies such as smartphones and cameras can be used to help measure indicators of soil health.",
+      ],
+      image: "/vess-score-chart.png",
+      imageAlt:
+        "Soil structure reference chart showing examples of different soil structure conditions",
+      imageCredit:
+        "Maan rakenteen aistinvarainen arviointi (MARA), University of Helsinki Ruralia Institute / OSMO project. CC BY-SA 4.0.",
+      imageCreditUrl: "https://aoe.fi/materiaali/1126",
+    },
+    {
+      heading: "Why this matters",
+      paragraphs: [
+        "Laboratory soil analysis remains important, but soil health also has a physical dimension. Simple visual methods can provide useful information about soil structure directly in the field.",
+        "If photographs can help record or quantify some of these observations, the same approach could make it easier to collect comparable information across farms and Living Labs.",
+        "That is what HAMK is exploring as part of CAgriLab.",
+      ],
+    },
+  ],
+}, 
 
   {
     slug: "exploring-cagrilab-catalogue",
