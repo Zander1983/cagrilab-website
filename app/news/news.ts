@@ -14,10 +14,81 @@ sections: {
   imageAlt?: string;
   imageCredit?: string;
   imageCreditUrl?: string;
+  link?: string;
+linkText?: string;
 }[];
 };
 
 export const newsItems: NewsItem[] = [
+
+
+
+{
+  slug: "energy-dependence-of-beef-production",
+  date: "December 2026",
+  category: "Research",
+  title: "The energy dependence of beef production in Ireland",
+  excerpt:
+    "Research presented at TUS Research Day examines the energy requirements of Irish beef production and explores their implications for regenerative agriculture.",
+  intro:
+    "At TUS Research Day on 30 November 2026, CAgriLab team member Mark Kelly presented recently published research examining the energy dependence of Irish beef production and its implications for the renewable energy transition.",
+  sections: [
+    {
+      heading: "Measuring the energy return of food production",
+      paragraphs: [
+        "Energy Return on Energy Invested (EROI) is a measure commonly used to assess energy sources such as oil, wind and solar power. It compares the amount of energy obtained with the amount of energy required to obtain it.",
+        "In the 1970s, ecologists Charles Hall and David Pimentel began applying this concept to food production. The development of industrial agriculture has enabled significant increases in food production, accompanied by changes in the amount and type of energy used.",
+        "Applying EROI to agriculture provides a way of examining the relationship between food production and its external energy requirements.",
+      ],
+      image: "/eroir_over_time.png",
+      imageAlt:
+        "Illustrative changes in the energy return of food production over time",
+    },
+    {
+      heading: "A case study of an Irish beef farm",
+      paragraphs: [
+        "The research examined a 52-hectare beef finishing farm in County Tipperary, finishing approximately 100 steers annually. The farm employed several low-input practices, including rotational grazing, clover and high-density impact grazing, with cattle finished on grass without concentrates.",
+        "The study compared the human-edible energy gained during beef finishing with the external energy inputs associated with the farm. These included recurring inputs such as diesel, fertiliser and silage plastic, as well as the energy embodied in buildings and machinery.",
+        "When all these inputs were included, approximately 12 units of external energy were required for every unit of human-edible energy gained during beef finishing.",
+        "Renewable energy accounted for 2.48% of total energy inputs, while final electricity consumption accounted for 1.63%. These findings highlight the importance of considering energy inputs beyond electricity when examining the renewable energy transition in agriculture.",
+      ],
+      image: "/eroi_results.png",
+      imageAlt:
+        "Breakdown of recurring and embodied energy inputs on an Irish beef finishing farm",
+    },
+    {
+      heading: "Exploring opportunities to reduce energy dependence",
+      paragraphs: [
+        "The presentation explored several potential approaches to reducing fossil fuel dependence in agriculture, including biomethane production from animal slurry, geothermal-heated polytunnels and renewable-powered electric farm machinery.",
+        "Alongside technological alternatives, the presentation considered how different approaches to farm management and food production might influence overall energy requirements.",
+        "These are areas where further research and practical experimentation could help establish what is technically and economically feasible.",
+      ],
+    },
+    {
+      heading: "Regenerative agriculture and the wider food system",
+      paragraphs: [
+        "The presentation also explored the relationship between farming practices and the wider food system, drawing on the work of agricultural thinker Gunnar Rundgren.",
+        "Farmers adopting regenerative practices operate within the same markets as conventional producers. Understanding how these markets influence farm management, mechanisation and external energy inputs is therefore relevant to the development of regenerative agriculture.",
+        "Examples of alternative approaches were presented, including Cloughjordan Community Farm in Ireland, Herenboeren in the Netherlands and community-supported agriculture in Germany. These initiatives offer different ways of connecting farmers and consumers through food production.",
+      ],
+      image: "/eroi_system_change.png",
+      imageAlt:
+        "Presentation slide exploring the relationship between farming practices and the wider food system",
+    },
+    {
+      heading: "Opportunities for further research",
+      paragraphs: [
+        "One proposed direction for further research is to examine the energy requirements of alternative agricultural systems, including permaculture food forests with integrated livestock, alongside their economic viability and contribution to local food supply.",
+        "Agricultural Living Labs provide an opportunity to investigate these questions under real farming conditions. Sharing data and findings through platforms such as CAgriLab could support comparisons between different agricultural practices and production systems.",
+"The research paper, The edible energy return on investment in dairy-bred beef finishing in Ireland, was published in Frontiers in Sustainable Resource Management in October 2026.",
+      ],
+      link: "https://doi.org/10.3389/fsrma.2026.1948659",
+linkText: "Read the full open-access research paper",
+    },
+  ],
+},
+
+
 
  {
   slug: "low-cost-soil-structure-assessment",
@@ -29,7 +100,7 @@ export const newsItems: NewsItem[] = [
   intro:
     "Assessing soil structure does not necessarily require expensive equipment. CAgriLab partner HAMK is exploring whether simple field assessments can be combined with image analysis to make soil monitoring more accessible.",
 
-  sections: [
+  sections: [    
     {
       heading: "Looking at the soil",
       paragraphs: [

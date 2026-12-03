@@ -246,6 +246,19 @@ export default function Home() {
         </div>
       </section>
 
+      {section.link && (
+  <p>
+    <a
+      href={section.link}
+      target="_blank"
+      rel="noopener noreferrer"
+      style={{ color: "#2563eb", textDecoration: "underline" }}
+    >
+      {section.linkText || section.link}
+    </a>
+  </p>
+)}
+
       {/* CTA */}
       <section className="cta-section">
         <div className="container cta">

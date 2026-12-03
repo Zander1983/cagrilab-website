@@ -1,3 +1,4 @@
+
 import { notFound } from "next/navigation";
 import { getNewsItem, newsItems } from "../news";
 import Footer from "@/app/components/Footer";
@@ -91,6 +92,22 @@ export default async function NewsArticlePage({
                 <p key={paragraphIndex}>{paragraph}</p>
               ))}
 
+              {/* Optional section link */}
+              {section.link && (
+                <p>
+                  <a
+                    href={section.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      color: "#2563eb",
+                      textDecoration: "underline",
+                    }}
+                  >
+                    {section.linkText || section.link}
+                  </a>
+                </p>
+              )}
 
               {/* Optional section image */}
               {section.image && (
