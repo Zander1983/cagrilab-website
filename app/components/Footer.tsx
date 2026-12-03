@@ -17,6 +17,10 @@ export default function Footer() {
             National Centre for Research and Development (Poland), and the
             Ministry of Agriculture and Forestry (Finland).
           </p>
+
+          <p>
+            <a href="/privacy">Privacy &amp; Cookies</a>
+          </p>
         </div>
       </div>
     </footer>

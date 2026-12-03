@@ -32,9 +32,10 @@ export default function CookieConsent() {
           <div>
             <strong>Website cookies</strong>
             <p>
-              We use optional analytics cookies to understand
-              how visitors use the CAgriLab website.
-              You can accept or reject these cookies.
+            We use optional analytics cookies to understand
+            how visitors use the CAgriLab website.
+            You can accept or reject these cookies.{" "}
+            <a href="/privacy">Privacy and Cookie Notice</a>.
             </p>
           </div>
 
@@ -52,10 +53,25 @@ export default function CookieConsent() {
       {consent !== null && (
         <button
           className="cookie-settings"
-          onClick={() => {
+            onClick={() => {
             localStorage.removeItem("analytics-consent");
+
+            document.cookie.split(";").forEach((cookie) => {
+                const name = cookie.split("=")[0].trim();
+
+                if (name === "_ga" || name.startsWith("_ga_")) {
+                ["", "cagrilab.eu", ".cagrilab.eu", window.location.hostname]
+                    .forEach((domain) => {
+                    document.cookie =
+                        `${name}=; Max-Age=0; path=/` +
+                        (domain ? `; domain=${domain}` : "");
+                    });
+                }
+            });
+
             window.location.reload();
-          }}
+            }}
+
         >
           Cookie settings
         </button>
