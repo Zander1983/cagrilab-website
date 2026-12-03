@@ -1753,3 +1753,66 @@ footer {
   border: none;
   background: white;
 }
+
+
+.cookie-banner {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  max-width: 760px;
+  margin: auto;
+  padding: 20px 24px;
+  background: #fff;
+  color: #24352b;
+  border: 1px solid #d5ddd5;
+  border-radius: 12px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.cookie-banner p {
+  font-size: 14px;
+  margin: 6px 0 0;
+  line-height: 1.5;
+}
+
+.cookie-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.cookie-actions button {
+  padding: 10px 20px;
+  border: 1px solid #294c38;
+  border-radius: 6px;
+  background: #294c38;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cookie-settings {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  background: white;
+  color: #294c38;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 6px 10px;
+  font-size: 11px;
+  cursor: pointer;
+  z-index: 999;
+}
+
+@media (max-width: 600px) {
+  .cookie-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+}
